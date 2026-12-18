@@ -1,0 +1,28 @@
+[project]
+name = "housing-rates-pipeline"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Colby Ma",email = "Colbyma12@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas (>=3.1.1,<4.0.0)",
+    "psycopg2-binary (>=2.9.13,<3.0.0)",
+    "requests (>=2.34.2,<3.0.0)",
+    "python-dotenv (>=1.2.4,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "housing_rates_pipeline", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "jupyter (>=1.1.1,<2.0.0)"
+]
