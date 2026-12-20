@@ -1,7 +1,7 @@
 [[series]]
 name = "policy_rate"
-source = "boc"
-code = "V39079"
+source = "statcan"
+code = "v39079"
 frequency = "daily"
 unit = "percent"
 start_date = "2008-01-01"
