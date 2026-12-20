@@ -1,0 +1,55 @@
+[[series]]
+name = "policy_rate"
+source = "boc"
+code = "V39079"
+frequency = "daily"
+unit = "percent"
+start_date = "2008-01-01"
+
+[[series]]
+name = "mortgage_rate_5y"
+source = "boc"
+code = "V80691335"
+frequency = "weekly"
+unit = "percent"
+start_date = "2008-01-01"
+
+[[series]]
+name = "house_price_index"
+source = "statcan"
+code = "v111955442"
+frequency = "monthly"
+unit = "index, 201612=100"
+start_date = "2008-01-01"
+
+[[series]]
+name = "cpi"
+source = "statcan"
+code = "v41690973"
+frequency = "monthly"
+unit = "index, 2002=100"
+start_date = "2008-01-01"
+
+[[series]]
+name = "household_debt"
+source = "statcan"
+code = "v1038036700"
+frequency = "quarterly"
+unit = "millions of dollars"
+start_date = "2008-01-01"
+
+[[series]]
+name = "mortgage_debt"
+source = "statcan"
+code = "v1038036703"
+frequency = "quarterly"
+unit = "millions of dollars"
+start_date = "2008-01-01"
+
+[[series]]
+name = "debt_to_income"
+source = "statcan"
+code = "v1038036698"
+frequency = "quarterly"
+unit = "percent"
+start_date = "2008-01-01"
